@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software in academic work, please cite it as below."
+authors:
+  - family-names: Devine
+    given-names: Derek M.
+title: "DRIC: Divine Renormalization-Inspired Closures- MoM FLAME and PHI FLAME"
+version: 0.1.0
+date-released: 2026-1-18
+url: "https://github.com/DDevine-source/dric_divine_closure"
+license: BSD-3-Clause

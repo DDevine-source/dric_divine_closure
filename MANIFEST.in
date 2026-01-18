@@ -1,0 +1,6 @@
+# MANIFEST.in (at project root)
+
+include README.md
+include LICENSE
+recursive-include dric_divine_closure/data *.json *.txt
+recursive-include examples *.py *.ipynb

@@ -1,0 +1,15 @@
+# PyCharm
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter junk (but KEEP notebooks)
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Large outputs (if any)
+outputs/

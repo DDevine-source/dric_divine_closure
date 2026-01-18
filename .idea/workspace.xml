@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5f734cd3-3ac7-440e-b147-0f3964c2847d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dric_divine_closure.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CITATION.cff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/License" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/MANIFEST.in" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dric_divine_closure/_init_.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dric_divine_closure/data_generate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dric_divine_closure/gui.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dric_divine_closure/methods/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dric_divine_closure/methods/method0_mean_flame.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dric_divine_closure/methods/method1_mom_flame.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dric_divine_closure/methods/method2_som_flame.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dric_divine_closure/methods/method3_phi_flame.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dric_divine_closure/methods/sweep_mom_at_zero.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dric_divine_closure/plots.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dric_divine_closure/plots_helpers.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dric_divine_closure/selectors.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dric_divine_closure/sweep_mom_at_zero.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dric_divine_closure/utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/examples/debug_method2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/examples/notebook_examples.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/examples/testscript2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/setup.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Jupyter Notebook" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="2y4PhU1wKGlPI4eqvmMkIj4SJHZ" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.DRIC GUI.executor": "Run",
+    "Python.debug_method2.executor": "Run",
+    "Python.simple_script.executor": "Run",
+    "Python.testscript2.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/Derek/PycharmProjects/dric_divine_closure/dric_divine_closure/methods",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Derek\PycharmProjects\dric_divine_closure\dric_divine_closure\methods" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Derek\PycharmProjects\dric_divine_closure\dric_divine_closure" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.DRIC GUI">
+    <configuration name="DRIC GUI" type="PythonConfigurationType" factoryName="Python">
+      <module name="dric_divine_closure" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.12 (dric_divine_closure)" />
+      <option name="WORKING_DIRECTORY" value="C:\Users\Derek\PycharmProjects\dric_divine_closure" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="dric_divine_closure.gui" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="true" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="debug_method2" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="dric_divine_closure" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/examples" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/examples/debug_method2.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="simple_script" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="dric_divine_closure" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/examples" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/examples/simple_script.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="testscript2" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="dric_divine_closure" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/examples" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/examples/testscript2.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Python.DRIC GUI" />
+      <item itemvalue="Python.debug_method2" />
+      <item itemvalue="Python.simple_script" />
+      <item itemvalue="Python.testscript2" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.testscript2" />
+        <item itemvalue="Python.simple_script" />
+        <item itemvalue="Python.debug_method2" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-6a121458b545-JavaScript-PY-251.25410.159" />
+        <option value="bundled-python-sdk-e0ed3721d81e-36ea0e71a18c-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-251.25410.159" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5f734cd3-3ac7-440e-b147-0f3964c2847d" name="Changes" comment="" />
+      <created>1749090992981</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1749090992981</updated>
+      <workItem from="1749090993849" duration="4983000" />
+      <workItem from="1749097035471" duration="389000" />
+      <workItem from="1749513847825" duration="3848000" />
+      <workItem from="1749518177550" duration="802000" />
+      <workItem from="1749519537072" duration="1477000" />
+      <workItem from="1749522356821" duration="1788000" />
+      <workItem from="1749524598217" duration="1396000" />
+      <workItem from="1749527086841" duration="2754000" />
+      <workItem from="1749530557554" duration="646000" />
+      <workItem from="1749531840463" duration="135000" />
+      <workItem from="1749532012530" duration="2420000" />
+      <workItem from="1749781143094" duration="2127000" />
+      <workItem from="1749784125858" duration="5663000" />
+      <workItem from="1749918864765" duration="388000" />
+      <workItem from="1749919973052" duration="343000" />
+      <workItem from="1749942913631" duration="92000" />
+      <workItem from="1749943674653" duration="140000" />
+      <workItem from="1749959213797" duration="142000" />
+      <workItem from="1749959375304" duration="1361000" />
+      <workItem from="1750043839974" duration="1600000" />
+      <workItem from="1750045468773" duration="1490000" />
+      <workItem from="1750046982121" duration="1137000" />
+      <workItem from="1750050026862" duration="150000" />
+      <workItem from="1750050186592" duration="606000" />
+      <workItem from="1750050805739" duration="157000" />
+      <workItem from="1750050974208" duration="759000" />
+      <workItem from="1750051748852" duration="367000" />
+      <workItem from="1750052128506" duration="505000" />
+      <workItem from="1750052646082" duration="201000" />
+      <workItem from="1750085519920" duration="916000" />
+      <workItem from="1750086452371" duration="557000" />
+      <workItem from="1750087025187" duration="2332000" />
+      <workItem from="1750095086282" duration="894000" />
+      <workItem from="1750388192952" duration="539000" />
+      <workItem from="1750388745711" duration="1464000" />
+      <workItem from="1750390236855" duration="424000" />
+      <workItem from="1750390676356" duration="424000" />
+      <workItem from="1750391115351" duration="499000" />
+      <workItem from="1750391627789" duration="400000" />
+      <workItem from="1750392038173" duration="455000" />
+      <workItem from="1750392505706" duration="933000" />
+      <workItem from="1750393991175" duration="1379000" />
+      <workItem from="1750396238365" duration="662000" />
+      <workItem from="1750396919563" duration="261000" />
+      <workItem from="1750443910953" duration="1503000" />
+      <workItem from="1750612379115" duration="364000" />
+      <workItem from="1750614636995" duration="518000" />
+      <workItem from="1750615745833" duration="269000" />
+      <workItem from="1750616036817" duration="128000" />
+      <workItem from="1750647011633" duration="57000" />
+      <workItem from="1750647077024" duration="460000" />
+      <workItem from="1750647551940" duration="512000" />
+      <workItem from="1750648345223" duration="381000" />
+      <workItem from="1750648930893" duration="123000" />
+      <workItem from="1750649066234" duration="301000" />
+      <workItem from="1750649517409" duration="28000" />
+      <workItem from="1750649556890" duration="478000" />
+      <workItem from="1750650292665" duration="191000" />
+      <workItem from="1750650497330" duration="608000" />
+      <workItem from="1750732697115" duration="701000" />
+      <workItem from="1750733625915" duration="395000" />
+      <workItem from="1750734667476" duration="20000" />
+      <workItem from="1750734697732" duration="202000" />
+      <workItem from="1750734916961" duration="179000" />
+      <workItem from="1750735110496" duration="73000" />
+      <workItem from="1750735195744" duration="381000" />
+      <workItem from="1750735710921" duration="227000" />
+      <workItem from="1750735953089" duration="520000" />
+      <workItem from="1750736571619" duration="370000" />
+      <workItem from="1750736957334" duration="356000" />
+      <workItem from="1750737327350" duration="294000" />
+      <workItem from="1750737635992" duration="615000" />
+      <workItem from="1750738313555" duration="107000" />
+      <workItem from="1750738433245" duration="251000" />
+      <workItem from="1750738698155" duration="463000" />
+      <workItem from="1750739175862" duration="128000" />
+      <workItem from="1750739313048" duration="286000" />
+      <workItem from="1750783248035" duration="40000" />
+      <workItem from="1750783299045" duration="536000" />
+      <workItem from="1750783850821" duration="321000" />
+      <workItem from="1750786246769" duration="23000" />
+      <workItem from="1750786280002" duration="253000" />
+      <workItem from="1750787223064" duration="18000" />
+      <workItem from="1750787390965" duration="16000" />
+      <workItem from="1750787418333" duration="206000" />
+      <workItem from="1750787637195" duration="197000" />
+      <workItem from="1750787845819" duration="125000" />
+      <workItem from="1750787983350" duration="92000" />
+      <workItem from="1750788086880" duration="80000" />
+      <workItem from="1750788179065" duration="858000" />
+      <workItem from="1750789054918" duration="115000" />
+      <workItem from="1750803742499" duration="102000" />
+      <workItem from="1750803974978" duration="18000" />
+      <workItem from="1750804356120" duration="22000" />
+      <workItem from="1750804388798" duration="256000" />
+      <workItem from="1750825097374" duration="1149000" />
+      <workItem from="1750827531597" duration="284000" />
+      <workItem from="1750827831830" duration="904000" />
+      <workItem from="1750829739120" duration="4027000" />
+      <workItem from="1750833891367" duration="262000" />
+      <workItem from="1750834166836" duration="202000" />
+      <workItem from="1750834381590" duration="80000" />
+      <workItem from="1750904062995" duration="506000" />
+      <workItem from="1750909064455" duration="16000" />
+      <workItem from="1750909126488" duration="168000" />
+      <workItem from="1750910318045" duration="27000" />
+      <workItem from="1750910356135" duration="469000" />
+      <workItem from="1750910993121" duration="119000" />
+      <workItem from="1750911124686" duration="63000" />
+      <workItem from="1750911199182" duration="91000" />
+      <workItem from="1750911302535" duration="122000" />
+      <workItem from="1750911435971" duration="426000" />
+      <workItem from="1750912525843" duration="464000" />
+      <workItem from="1750913251902" duration="497000" />
+      <workItem from="1750916074345" duration="228000" />
+      <workItem from="1750916316052" duration="3474000" />
+      <workItem from="1750967866326" duration="36000" />
+      <workItem from="1750967911213" duration="1290000" />
+      <workItem from="1751254355173" duration="3997000" />
+      <workItem from="1751262602600" duration="696000" />
+      <workItem from="1751430060563" duration="840000" />
+      <workItem from="1751433703567" duration="407000" />
+      <workItem from="1751485097879" duration="1220000" />
+      <workItem from="1751951481964" duration="1938000" />
+      <workItem from="1768558760184" duration="4991000" />
+      <workItem from="1768588102546" duration="1236000" />
+      <workItem from="1768766541467" duration="1390000" />
+      <workItem from="1768768473283" duration="4155000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="jupyter-line">
+          <url>file://$PROJECT_DIR$/examples/notebook_examples.ipynb</url>
+          <line>35</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/dric_divine_closure$debug_method2.coverage" NAME="debug_method2 Coverage Results" MODIFIED="1749535236318" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/examples" />
+    <SUITE FILE_PATH="coverage/dric_divine_closure$testscript2.coverage" NAME="testscript2 Coverage Results" MODIFIED="1749782364071" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/examples" />
+    <SUITE FILE_PATH="coverage/dric_divine_closure$DRIC_GUI.coverage" NAME="DRIC GUI Coverage Results" MODIFIED="1768771876399" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="C:\Users\Derek\PycharmProjects\dric_divine_closure" />
+    <SUITE FILE_PATH="coverage/dric_divine_closure$simple_script.coverage" NAME="simple_script Coverage Results" MODIFIED="1749532120906" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/examples" />
+  </component>
+</project>
