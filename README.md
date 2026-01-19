@@ -10,10 +10,12 @@ Portions of this repository include code derived from the original
 Mean-FLAME implementation:
 Copyright (c) 2024, Laurent Hébert-Dufresne and Nicholas Landry  
 Licensed under the BSD 3-Clause License.
+
 ------------------------------------------------------------------
 
-This repository also contains independent modifications and new
-extensions including DRIC and PHI-FLAME closures:
+This repository also contains independent new
+extensions including variance aware and PHI-FLAME closures:
+
 Copyright (c) 2025–2026, Derek Devine
 
 All modifications and extensions are provided under the same
